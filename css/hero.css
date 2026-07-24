@@ -1,7 +1,16 @@
-.hero-img {
+.hero-img,
+.botton-hero .hero-img {
   height: 400px;
   width: 100%;
-  background: url(/img/hero-mobile.jpg) no-repeat;
+}
+
+.hero-img {
+  background: url(/img/hero-mobile.jpg) no-repeat center;
+  background-size: cover;
+}
+
+.botton-hero .hero-img {
+  background: url(/img/rodape-mobile.png) no-repeat center;
   background-size: cover;
 }
 
@@ -17,7 +26,13 @@
 @media screen and (min-width: 768px) {
   .hero-img {
     height: 620px;
-    background: url(/img/hero-tablet.jpg) no-repeat;
+    background: url(/img/hero-tablet.jpg) no-repeat center;
+    background-size: cover;
+  }
+
+  .botton-hero .hero-img {
+    height: 400px;
+    background: url(/img/rodape-tablet.png) no-repeat center;
     background-size: cover;
   }
 
@@ -30,7 +45,13 @@
 @media screen and (min-width: 1024px) {
   .hero-img {
     height: 620px;
-    background: url(/img/hero-desktop.jpg) no-repeat;
+    background: url(/img/hero-desktop.jpg) no-repeat center;
+    background-size: cover;
+  }
+
+  .botton-hero .hero-img {
+    height: 600px;
+    background: url(/img/rodape-desktop.png) no-repeat center;
     background-size: cover;
   }
 
