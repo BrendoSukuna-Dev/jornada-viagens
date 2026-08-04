@@ -26,6 +26,29 @@
   grid-column: span 2;
 }
 
+/* PACOTES DE VIAGENS */
+.travel-packages .content-container .image-gallery .image.first {
+  background: url(/img/travel-packages/gallery1-pacotes-de-viagens-mobile.png)
+    no-repeat;
+  background-size: cover;
+}
+
+.travel-packages .content-container .image-gallery .image.second {
+  background: url(/img/travel-packages/gallery2-pacotes-de-viagens-mobile.png)
+    no-repeat;
+  background-size: cover;
+}
+
+.travel-packages .content-container .image-gallery .image.thirdy {
+  background: url(/img/travel-packages/gallery3-pacotes-de-viagens-mobile.png)
+    no-repeat;
+  background-size: cover;
+}
+
+.travel-packages .content-container .image-gallery .image.colspan-2 {
+  grid-column: span 2;
+}
+
 @media screen and (min-width: 768px) {
   .payments .content-container .image-gallery .image.first {
     background: url(/img/gallery1-tablet.png) no-repeat;
@@ -39,6 +62,25 @@
 
   .payments .content-container .image-gallery .image.thirdy {
     background: url(/img/gallery3-tablet.png) no-repeat;
+    background-size: cover;
+  }
+
+  /* PACOTES DE VIAGENS */
+  .travel-packages .content-container .image-gallery .image.first {
+    background: url(/img/travel-packages/gallery1-pacotes-de-viagens-tablet.png)
+      no-repeat;
+    background-size: cover;
+  }
+
+  .travel-packages .content-container .image-gallery .image.second {
+    background: url(/img/travel-packages/gallery2-pacotes-de-viagens-tablet.png)
+      no-repeat;
+    background-size: cover;
+  }
+
+  .travel-packages .content-container .image-gallery .image.thirdy {
+    background: url(/img/travel-packages/gallery3-pacotes-de-viagens-tablet.png)
+      no-repeat;
     background-size: cover;
   }
 }
